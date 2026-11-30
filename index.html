@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#0B0F14" />
+    <title>Krishna Naithani — Developer, Creator, Problem Solver</title>
+    <meta
+      name="description"
+      content="Krishna Naithani is a student developer building practical digital experiences with Python, HTML, CSS, SQL and MySQL. Building ideas into experiences, one line of code at a time."
+    />
+    <meta property="og:title" content="Krishna Naithani — Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Building ideas into experiences, one line of code at a time."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      try {
+        if (localStorage.getItem('kn-theme') === 'light') {
+          document.documentElement.dataset.theme = 'light'
+        }
+      } catch (error) {
+        /* theme falls back to dark */
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
